@@ -1,0 +1,803 @@
+[
+  {
+    "question":"What data structure uses LIFO?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which data structure uses FIFO?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Heap",
+    "option4":"Tree",
+    "answer":"Queue"
+  },
+  {
+    "question":"Binary search works on which type of array?",
+    "option1":"Sorted",
+    "option2":"Unsorted",
+    "option3":"Random",
+    "option4":"Dynamic",
+    "answer":"Sorted"
+  },
+  {
+    "question":"Worst case time complexity of linear search?",
+    "option1":"O(log n)",
+    "option2":"O(n)",
+    "option3":"O(n log n)",
+    "option4":"O(1)",
+    "answer":"O(n)"
+  },
+  {
+    "question":"Which traversal prints BST in sorted order?",
+    "option1":"Preorder",
+    "option2":"Postorder",
+    "option3":"Inorder",
+    "option4":"Level order",
+    "answer":"Inorder"
+  },
+  {
+    "question":"Which data structure is used for recursion?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Array",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which sorting algorithm is the fastest on average?",
+    "option1":"Bubble Sort",
+    "option2":"Quick Sort",
+    "option3":"Selection Sort",
+    "option4":"Insertion Sort",
+    "answer":"Quick Sort"
+  },
+  {
+    "question":"Which data structure is used in BFS?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Tree",
+    "option4":"Array",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which data structure is used in DFS?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Heap",
+    "option4":"Array",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which sorting algorithm repeatedly swaps adjacent elements?",
+    "option1":"Merge Sort",
+    "option2":"Bubble Sort",
+    "option3":"Quick Sort",
+    "option4":"Heap Sort",
+    "answer":"Bubble Sort"
+  },
+  {
+    "question":"Which structure represents hierarchical data?",
+    "option1":"Array",
+    "option2":"Tree",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Tree"
+  },
+  {
+    "question":"What is the root node?",
+    "option1":"Top node of a tree",
+    "option2":"Bottom node",
+    "option3":"Leaf node",
+    "option4":"Internal node",
+    "answer":"Top node of a tree"
+  },
+  {
+    "question":"Which algorithm finds shortest path in graph?",
+    "option1":"Prim",
+    "option2":"Dijkstra",
+    "option3":"Kruskal",
+    "option4":"DFS",
+    "answer":"Dijkstra"
+  },
+  {
+    "question":"Which data structure stores key-value pairs?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Hash Table",
+    "option4":"Tree",
+    "answer":"Hash Table"
+  },
+  {
+    "question":"What is the height of a tree?",
+    "option1":"Number of nodes",
+    "option2":"Longest path from root to leaf",
+    "option3":"Shortest path",
+    "option4":"Total edges",
+    "answer":"Longest path from root to leaf"
+  },
+  {
+    "question":"Which sorting algorithm divides the array into halves?",
+    "option1":"Bubble Sort",
+    "option2":"Merge Sort",
+    "option3":"Selection Sort",
+    "option4":"Insertion Sort",
+    "answer":"Merge Sort"
+  },
+  {
+    "question":"Which data structure uses priority?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Priority Queue",
+    "option4":"Array",
+    "answer":"Priority Queue"
+  },
+  {
+    "question":"Which traversal visits root first?",
+    "option1":"Inorder",
+    "option2":"Preorder",
+    "option3":"Postorder",
+    "option4":"Level order",
+    "answer":"Preorder"
+  },
+  {
+    "question":"What is the worst case complexity of Bubble Sort?",
+    "option1":"O(n)",
+    "option2":"O(n log n)",
+    "option3":"O(n²)",
+    "option4":"O(log n)",
+    "answer":"O(n²)"
+  },
+  {
+    "question":"Which structure is used for scheduling tasks?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which data structure is used in recursion internally?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Heap",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which sorting algorithm has best case O(n)?",
+    "option1":"Insertion Sort",
+    "option2":"Bubble Sort",
+    "option3":"Selection Sort",
+    "option4":"Quick Sort",
+    "answer":"Insertion Sort"
+  },
+  {
+    "question":"Which data structure is used in undo operations?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which graph traversal uses queue?",
+    "option1":"DFS",
+    "option2":"BFS",
+    "option3":"Dijkstra",
+    "option4":"Prim",
+    "answer":"BFS"
+  },
+  {
+    "question":"Which data structure stores elements in contiguous memory?",
+    "option1":"Array",
+    "option2":"Linked List",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Array"
+  },
+  {
+    "question":"Which algorithm finds minimum spanning tree?",
+    "option1":"Prim",
+    "option2":"Binary Search",
+    "option3":"DFS",
+    "option4":"Linear Search",
+    "answer":"Prim"
+  },
+  {
+    "question":"Which structure allows insertion and deletion at both ends?",
+    "option1":"Deque",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Tree",
+    "answer":"Deque"
+  },
+  {
+    "question":"Which tree has maximum two children per node?",
+    "option1":"Binary Tree",
+    "option2":"AVL Tree",
+    "option3":"B Tree",
+    "option4":"Heap",
+    "answer":"Binary Tree"
+  },
+  {
+    "question":"Which algorithm repeatedly selects minimum element?",
+    "option1":"Selection Sort",
+    "option2":"Merge Sort",
+    "option3":"Quick Sort",
+    "option4":"Heap Sort",
+    "answer":"Selection Sort"
+  },
+  {
+    "question":"Which structure connects nodes using edges?",
+    "option1":"Graph",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which algorithm is used for shortest path?",
+    "option1":"Dijkstra",
+    "option2":"Merge Sort",
+    "option3":"DFS",
+    "option4":"Bubble Sort",
+    "answer":"Dijkstra"
+  },
+  {
+    "question":"Which structure has nodes and pointers?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which structure always removes highest priority element?",
+    "option1":"Priority Queue",
+    "option2":"Stack",
+    "option3":"Array",
+    "option4":"Linked List",
+    "answer":"Priority Queue"
+  },
+  {
+    "question":"Which tree automatically balances itself?",
+    "option1":"AVL Tree",
+    "option2":"Binary Tree",
+    "option3":"Heap",
+    "option4":"Graph",
+    "answer":"AVL Tree"
+  },
+  {
+    "question":"Which algorithm divides list into smaller lists?",
+    "option1":"Merge Sort",
+    "option2":"Bubble Sort",
+    "option3":"Selection Sort",
+    "option4":"Insertion Sort",
+    "answer":"Merge Sort"
+  },
+  {
+    "question":"Which structure stores data in nodes?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which traversal visits children before root?",
+    "option1":"Postorder",
+    "option2":"Preorder",
+    "option3":"Inorder",
+    "option4":"Level order",
+    "answer":"Postorder"
+  },
+  {
+    "question":"Which algorithm is used in heap construction?",
+    "option1":"Heapify",
+    "option2":"Quick Sort",
+    "option3":"DFS",
+    "option4":"Prim",
+    "answer":"Heapify"
+  },
+  {
+    "question":"Which graph representation uses adjacency matrix?",
+    "option1":"Matrix",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Tree",
+    "answer":"Matrix"
+  },
+  {
+    "question":"Which data structure grows dynamically?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which structure uses push and pop operations?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Array",
+    "option4":"Tree",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which structure uses enqueue and dequeue?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which algorithm sorts by repeatedly inserting elements?",
+    "option1":"Insertion Sort",
+    "option2":"Bubble Sort",
+    "option3":"Merge Sort",
+    "option4":"Quick Sort",
+    "answer":"Insertion Sort"
+  },
+  {
+    "question":"Which structure is used for level order traversal?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Array",
+    "option4":"Graph",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which search algorithm checks elements sequentially?",
+    "option1":"Linear Search",
+    "option2":"Binary Search",
+    "option3":"DFS",
+    "option4":"BFS",
+    "answer":"Linear Search"
+  },
+  {
+    "question":"Which tree stores smaller values on left side?",
+    "option1":"Binary Search Tree",
+    "option2":"Heap",
+    "option3":"AVL Tree",
+    "option4":"Graph",
+    "answer":"Binary Search Tree"
+  },
+  {
+    "question":"Which sorting algorithm uses pivot element?",
+    "option1":"Quick Sort",
+    "option2":"Merge Sort",
+    "option3":"Bubble Sort",
+    "option4":"Selection Sort",
+    "answer":"Quick Sort"
+  },
+  {
+    "question":"Which structure is used for backtracking?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Array",
+    "option4":"Heap",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which tree is used in priority queue?",
+    "option1":"Heap",
+    "option2":"Binary Tree",
+    "option3":"AVL Tree",
+    "option4":"Graph",
+    "answer":"Heap"
+  },
+  {
+    "question":"Which structure uses nodes and edges?",
+    "option1":"Graph",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which algorithm sorts by dividing arrays recursively?",
+    "option1":"Merge Sort",
+    "option2":"Bubble Sort",
+    "option3":"Insertion Sort",
+    "option4":"Selection Sort",
+    "answer":"Merge Sort"
+  },
+  {
+    "question":"Which structure allows fast lookup using keys?",
+    "option1":"Hash Table",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Tree",
+    "answer":"Hash Table"
+  },
+  {
+    "question":"Which algorithm is used in network routing?",
+    "option1":"Dijkstra",
+    "option2":"Bubble Sort",
+    "option3":"DFS",
+    "option4":"Selection Sort",
+    "answer":"Dijkstra"
+  },
+  {
+    "question":"Which structure represents relationships?",
+    "option1":"Graph",
+    "option2":"Stack",
+    "option3":"Array",
+    "option4":"Queue",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which tree stores data in sorted order?",
+    "option1":"Binary Search Tree",
+    "option2":"Heap",
+    "option3":"AVL Tree",
+    "option4":"Graph",
+    "answer":"Binary Search Tree"
+  },
+  {
+    "question":"Which structure uses pointers to connect nodes?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Queue",
+    "option4":"Stack",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which structure is best for implementing BFS?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Heap",
+    "option4":"Tree",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which traversal prints root between subtrees?",
+    "option1":"Inorder",
+    "option2":"Preorder",
+    "option3":"Postorder",
+    "option4":"Level order",
+    "answer":"Inorder"
+  },
+  {
+    "question":"Which structure stores elements sequentially?",
+    "option1":"Array",
+    "option2":"Graph",
+    "option3":"Tree",
+    "option4":"Heap",
+    "answer":"Array"
+  },
+  {
+    "question":"Which algorithm repeatedly swaps adjacent elements?",
+    "option1":"Bubble Sort",
+    "option2":"Quick Sort",
+    "option3":"Merge Sort",
+    "option4":"Heap Sort",
+    "answer":"Bubble Sort"
+  },
+  {
+    "question":"Which data structure follows Last In First Out?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which algorithm is best for small datasets?",
+    "option1":"Insertion Sort",
+    "option2":"Merge Sort",
+    "option3":"Heap Sort",
+    "option4":"Quick Sort",
+    "answer":"Insertion Sort"
+  },
+  {
+    "question":"Which structure stores data in levels?",
+    "option1":"Tree",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Tree"
+  },
+  {
+    "question":"Which graph traversal uses recursion?",
+    "option1":"DFS",
+    "option2":"BFS",
+    "option3":"Prim",
+    "option4":"Kruskal",
+    "answer":"DFS"
+  },
+  {
+    "question":"Which structure allows direct access by index?",
+    "option1":"Array",
+    "option2":"Linked List",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Array"
+  },
+  {
+    "question":"Which sorting algorithm compares adjacent elements?",
+    "option1":"Bubble Sort",
+    "option2":"Quick Sort",
+    "option3":"Merge Sort",
+    "option4":"Heap Sort",
+    "answer":"Bubble Sort"
+  },
+  {
+    "question":"Which structure represents network connections?",
+    "option1":"Graph",
+    "option2":"Tree",
+    "option3":"Stack",
+    "option4":"Array",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which algorithm constructs minimum spanning tree?",
+    "option1":"Kruskal",
+    "option2":"Binary Search",
+    "option3":"Bubble Sort",
+    "option4":"DFS",
+    "answer":"Kruskal"
+  },
+  {
+    "question":"Which structure supports dynamic size easily?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which structure is used in expression evaluation?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Graph",
+    "option4":"Array",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which traversal visits nodes level by level?",
+    "option1":"Level Order",
+    "option2":"Inorder",
+    "option3":"Postorder",
+    "option4":"Preorder",
+    "answer":"Level Order"
+  },
+  {
+    "question":"Which data structure uses hashing?",
+    "option1":"Hash Table",
+    "option2":"Queue",
+    "option3":"Stack",
+    "option4":"Tree",
+    "answer":"Hash Table"
+  },
+  {
+    "question":"Which algorithm is divide and conquer?",
+    "option1":"Merge Sort",
+    "option2":"Bubble Sort",
+    "option3":"Insertion Sort",
+    "option4":"Selection Sort",
+    "answer":"Merge Sort"
+  },
+  {
+    "question":"Which structure organizes data hierarchically?",
+    "option1":"Tree",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Tree"
+  },
+  {
+    "question":"Which structure removes elements from front?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Heap",
+    "option4":"Tree",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which algorithm selects smallest element repeatedly?",
+    "option1":"Selection Sort",
+    "option2":"Merge Sort",
+    "option3":"Quick Sort",
+    "option4":"Bubble Sort",
+    "answer":"Selection Sort"
+  },
+  {
+    "question":"Which structure is best for implementing recursion?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which structure stores parent-child relationships?",
+    "option1":"Tree",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Array",
+    "answer":"Tree"
+  },
+  {
+    "question":"Which structure connects nodes with edges?",
+    "option1":"Graph",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Array",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which algorithm sorts by choosing pivot?",
+    "option1":"Quick Sort",
+    "option2":"Bubble Sort",
+    "option3":"Insertion Sort",
+    "option4":"Selection Sort",
+    "answer":"Quick Sort"
+  },
+  {
+    "question":"Which data structure allows insertion at one end and deletion at the other?",
+    "option1":"Queue",
+    "option2":"Stack",
+    "option3":"Tree",
+    "option4":"Graph",
+    "answer":"Queue"
+  },
+  {
+    "question":"Which structure stores nodes with references?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which algorithm works by comparing and swapping?",
+    "option1":"Bubble Sort",
+    "option2":"Merge Sort",
+    "option3":"Quick Sort",
+    "option4":"Heap Sort",
+    "answer":"Bubble Sort"
+  },
+  {
+    "question":"Which structure stores elements in LIFO order?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Graph",
+    "option4":"Tree",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which algorithm divides list into two halves?",
+    "option1":"Merge Sort",
+    "option2":"Bubble Sort",
+    "option3":"Selection Sort",
+    "option4":"Insertion Sort",
+    "answer":"Merge Sort"
+  },
+  {
+    "question":"Which structure represents relationships among objects?",
+    "option1":"Graph",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Array",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which traversal visits root first?",
+    "option1":"Preorder",
+    "option2":"Inorder",
+    "option3":"Postorder",
+    "option4":"Level order",
+    "answer":"Preorder"
+  },
+  {
+    "question":"Which algorithm is used in path finding?",
+    "option1":"Dijkstra",
+    "option2":"Bubble Sort",
+    "option3":"Selection Sort",
+    "option4":"Insertion Sort",
+    "answer":"Dijkstra"
+  },
+  {
+    "question":"Which structure allows quick search by key?",
+    "option1":"Hash Table",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Tree",
+    "answer":"Hash Table"
+  },
+  {
+    "question":"Which tree stores minimum element at root?",
+    "option1":"Heap",
+    "option2":"Binary Tree",
+    "option3":"AVL Tree",
+    "option4":"Graph",
+    "answer":"Heap"
+  },
+  {
+    "question":"Which structure can grow and shrink dynamically?",
+    "option1":"Linked List",
+    "option2":"Array",
+    "option3":"Stack",
+    "option4":"Queue",
+    "answer":"Linked List"
+  },
+  {
+    "question":"Which algorithm finds minimum spanning tree?",
+    "option1":"Prim",
+    "option2":"Binary Search",
+    "option3":"DFS",
+    "option4":"Linear Search",
+    "answer":"Prim"
+  },
+  {
+    "question":"Which structure stores elements sequentially in memory?",
+    "option1":"Array",
+    "option2":"Graph",
+    "option3":"Tree",
+    "option4":"Stack",
+    "answer":"Array"
+  },
+  {
+    "question":"Which algorithm has average complexity O(n log n)?",
+    "option1":"Quick Sort",
+    "option2":"Bubble Sort",
+    "option3":"Insertion Sort",
+    "option4":"Selection Sort",
+    "answer":"Quick Sort"
+  },
+  {
+    "question":"Which structure is used to represent hierarchical data?",
+    "option1":"Tree",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Graph",
+    "answer":"Tree"
+  },
+  {
+    "question":"Which structure removes element from top?",
+    "option1":"Stack",
+    "option2":"Queue",
+    "option3":"Graph",
+    "option4":"Tree",
+    "answer":"Stack"
+  },
+  {
+    "question":"Which algorithm sorts by building a heap?",
+    "option1":"Heap Sort",
+    "option2":"Bubble Sort",
+    "option3":"Merge Sort",
+    "option4":"Insertion Sort",
+    "answer":"Heap Sort"
+  },
+  {
+    "question":"Which structure uses nodes connected by edges?",
+    "option1":"Graph",
+    "option2":"Stack",
+    "option3":"Queue",
+    "option4":"Array",
+    "answer":"Graph"
+  },
+  {
+    "question":"Which traversal visits root last?",
+    "option1":"Postorder",
+    "option2":"Preorder",
+    "option3":"Inorder",
+    "option4":"Level order",
+    "answer":"Postorder"
+  },
+  {
+    "question":"Which algorithm is best for nearly sorted arrays?",
+    "option1":"Insertion Sort",
+    "option2":"Quick Sort",
+    "option3":"Merge Sort",
+    "option4":"Heap Sort",
+    "answer":"Insertion Sort"
+  }
+
+]

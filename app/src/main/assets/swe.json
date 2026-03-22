@@ -1,0 +1,64 @@
+[
+  {"question":"What does SDLC stand for?","option1":"Software Development Life Cycle","option2":"System Design Life Cycle","option3":"Software Data Link Cycle","option4":"System Development Link Cycle","answer":"Software Development Life Cycle"},
+  {"question":"Which SDLC model is sequential?","option1":"Waterfall","option2":"Agile","option3":"Spiral","option4":"RAD","answer":"Waterfall"},
+  {"question":"Which model focuses on iterations?","option1":"Agile","option2":"Waterfall","option3":"V Model","option4":"Prototype","answer":"Agile"},
+  {"question":"Who interacts with the system requirements?","option1":"Stakeholder","option2":"Tester","option3":"Designer","option4":"Coder","answer":"Stakeholder"},
+  {"question":"SRS stands for?","option1":"Software Requirement Specification","option2":"System Requirement Solution","option3":"Software Resource Specification","option4":"System Resource Software","answer":"Software Requirement Specification"},
+  {"question":"Which phase defines system requirements?","option1":"Requirement Analysis","option2":"Testing","option3":"Coding","option4":"Maintenance","answer":"Requirement Analysis"},
+  {"question":"Which document defines system behavior?","option1":"SRS","option2":"Code","option3":"Design Diagram","option4":"Test Plan","answer":"SRS"},
+  {"question":"Which model supports risk analysis?","option1":"Spiral","option2":"Waterfall","option3":"Agile","option4":"RAD","answer":"Spiral"},
+  {"question":"Which testing verifies individual units?","option1":"Unit Testing","option2":"System Testing","option3":"Integration Testing","option4":"Acceptance Testing","answer":"Unit Testing"},
+  {"question":"Which testing checks module interactions?","option1":"Integration Testing","option2":"Unit Testing","option3":"Alpha Testing","option4":"Beta Testing","answer":"Integration Testing"},
+  {"question":"Which testing is done by users?","option1":"Acceptance Testing","option2":"Unit Testing","option3":"Integration Testing","option4":"Regression Testing","answer":"Acceptance Testing"},
+  {"question":"Which testing ensures bug fixes do not break code?","option1":"Regression Testing","option2":"Unit Testing","option3":"Beta Testing","option4":"Alpha Testing","answer":"Regression Testing"},
+  {"question":"Which diagram represents system structure?","option1":"Class Diagram","option2":"Use Case Diagram","option3":"Sequence Diagram","option4":"Activity Diagram","answer":"Class Diagram"},
+  {"question":"Which diagram shows interactions over time?","option1":"Sequence Diagram","option2":"Class Diagram","option3":"State Diagram","option4":"Deployment Diagram","answer":"Sequence Diagram"},
+  {"question":"Which UML diagram shows system behavior?","option1":"Use Case Diagram","option2":"Class Diagram","option3":"Deployment Diagram","option4":"Package Diagram","answer":"Use Case Diagram"},
+  {"question":"Which metric measures defects?","option1":"Defect Density","option2":"Cyclomatic Complexity","option3":"Lines of Code","option4":"Maintainability","answer":"Defect Density"},
+  {"question":"Which process manages code changes?","option1":"Version Control","option2":"Testing","option3":"Coding","option4":"Debugging","answer":"Version Control"},
+  {"question":"Which tool manages Git repositories?","option1":"GitHub","option2":"Excel","option3":"Photoshop","option4":"PowerPoint","answer":"GitHub"},
+  {"question":"Which model focuses on quick development?","option1":"RAD","option2":"Waterfall","option3":"Spiral","option4":"V Model","answer":"RAD"},
+  {"question":"Which process improves software quality?","option1":"Testing","option2":"Coding","option3":"Compilation","option4":"Execution","answer":"Testing"},
+
+  {"question":"Which testing checks the full system?","option1":"System Testing","option2":"Unit Testing","option3":"Integration Testing","option4":"Alpha Testing","answer":"System Testing"},
+  {"question":"Which maintenance fixes bugs?","option1":"Corrective","option2":"Adaptive","option3":"Perfective","option4":"Preventive","answer":"Corrective"},
+  {"question":"Which maintenance adapts to environment changes?","option1":"Adaptive","option2":"Corrective","option3":"Perfective","option4":"Preventive","answer":"Adaptive"},
+  {"question":"Which maintenance improves performance?","option1":"Perfective","option2":"Corrective","option3":"Adaptive","option4":"Preventive","answer":"Perfective"},
+  {"question":"Which maintenance prevents future issues?","option1":"Preventive","option2":"Corrective","option3":"Perfective","option4":"Adaptive","answer":"Preventive"},
+
+  {"question":"Which diagram models workflows?","option1":"Activity Diagram","option2":"Class Diagram","option3":"Sequence Diagram","option4":"Deployment Diagram","answer":"Activity Diagram"},
+  {"question":"Which UML diagram models states?","option1":"State Diagram","option2":"Class Diagram","option3":"Use Case","option4":"Sequence","answer":"State Diagram"},
+  {"question":"Which process manages project risks?","option1":"Risk Management","option2":"Debugging","option3":"Testing","option4":"Coding","answer":"Risk Management"},
+  {"question":"Which process estimates project cost?","option1":"Cost Estimation","option2":"Testing","option3":"Deployment","option4":"Maintenance","answer":"Cost Estimation"},
+  {"question":"Which metric measures program complexity?","option1":"Cyclomatic Complexity","option2":"Defect Density","option3":"LOC","option4":"Maintainability","answer":"Cyclomatic Complexity"},
+
+  {"question":"Which model validates each stage?","option1":"V Model","option2":"Agile","option3":"RAD","option4":"Spiral","answer":"V Model"},
+  {"question":"Which process collects user needs?","option1":"Requirement Gathering","option2":"Testing","option3":"Coding","option4":"Deployment","answer":"Requirement Gathering"},
+  {"question":"Which activity converts design to code?","option1":"Implementation","option2":"Testing","option3":"Analysis","option4":"Maintenance","answer":"Implementation"},
+  {"question":"Which stage delivers product to users?","option1":"Deployment","option2":"Testing","option3":"Coding","option4":"Analysis","answer":"Deployment"},
+  {"question":"Which activity corrects program errors?","option1":"Debugging","option2":"Testing","option3":"Compilation","option4":"Analysis","answer":"Debugging"},
+
+  {"question":"Which testing occurs before release?","option1":"Alpha Testing","option2":"Beta Testing","option3":"Unit Testing","option4":"Regression Testing","answer":"Alpha Testing"},
+  {"question":"Which testing occurs after release?","option1":"Beta Testing","option2":"Alpha Testing","option3":"Unit Testing","option4":"System Testing","answer":"Beta Testing"},
+
+  {"question":"Which process organizes development tasks?","option1":"Project Management","option2":"Coding","option3":"Testing","option4":"Debugging","answer":"Project Management"},
+  {"question":"Which tool tracks project tasks?","option1":"Jira","option2":"Excel","option3":"Photoshop","option4":"Chrome","answer":"Jira"},
+  {"question":"Which methodology promotes collaboration?","option1":"Agile","option2":"Waterfall","option3":"V Model","option4":"RAD","answer":"Agile"},
+
+  {"question":"Which Agile framework uses sprints?","option1":"Scrum","option2":"Waterfall","option3":"RAD","option4":"Spiral","answer":"Scrum"},
+  {"question":"Who manages Scrum team?","option1":"Scrum Master","option2":"Manager","option3":"Tester","option4":"Designer","answer":"Scrum Master"},
+  {"question":"Who defines product features?","option1":"Product Owner","option2":"Developer","option3":"Tester","option4":"Scrum Master","answer":"Product Owner"},
+
+  {"question":"Which document defines testing process?","option1":"Test Plan","option2":"SRS","option3":"Code","option4":"Design","answer":"Test Plan"},
+  {"question":"Which testing checks usability?","option1":"Usability Testing","option2":"Unit Testing","option3":"Integration Testing","option4":"Regression Testing","answer":"Usability Testing"},
+  {"question":"Which testing checks performance?","option1":"Performance Testing","option2":"Unit Testing","option3":"Integration Testing","option4":"Acceptance Testing","answer":"Performance Testing"},
+
+  {"question":"Which testing checks system under heavy load?","option1":"Load Testing","option2":"Unit Testing","option3":"Integration Testing","option4":"Alpha Testing","answer":"Load Testing"},
+  {"question":"Which testing checks security?","option1":"Security Testing","option2":"Load Testing","option3":"Unit Testing","option4":"Regression Testing","answer":"Security Testing"},
+
+  {"question":"Which diagram shows physical architecture?","option1":"Deployment Diagram","option2":"Class Diagram","option3":"Sequence Diagram","option4":"Activity Diagram","answer":"Deployment Diagram"},
+  {"question":"Which diagram groups related classes?","option1":"Package Diagram","option2":"Sequence Diagram","option3":"Activity Diagram","option4":"State Diagram","answer":"Package Diagram"},
+
+  {"question":"Which process ensures code quality?","option1":"Code Review","option2":"Compilation","option3":"Execution","option4":"Debugging","answer":"Code Review"},
+  {"question":"Which practice integrates code frequently?","option1":"Continuous Integration","option2":"Testing","option3":"Deployment","option4":"Maintenance","answer":"Continuous Integration"}
+]
